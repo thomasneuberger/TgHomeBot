@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-TgHomeBot is a .NET 8.0 application that monitors smart home devices (primarily Home Assistant) and sends notifications via Telegram when household appliances finish their tasks (e.g., washing machine, dishwasher).
+TgHomeBot is a .NET 11.0 application that monitors smart home devices (primarily Home Assistant) and sends notifications via Telegram when household appliances finish their tasks (e.g., washing machine, dishwasher).
 
 ## Architecture
 
@@ -53,7 +53,7 @@ The solution follows a **modular, multi-project architecture** organized into fu
 
 ### C# Style
 
-- **Target Framework**: .NET 8.0
+- **Target Framework**: .NET 11.0
 - **Language Version**: C# 12 with latest features
 - **Nullable Reference Types**: Enabled (`<Nullable>enable</Nullable>`)
 - **Implicit Usings**: Enabled (`<ImplicitUsings>enable</ImplicitUsings>`)
